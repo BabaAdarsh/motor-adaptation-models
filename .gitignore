@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# keep committed example figures; ignore stray ones
+figures/*.png
+!figures/spontaneous_recovery.png
